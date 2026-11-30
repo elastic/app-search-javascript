@@ -1,3 +1,6 @@
+
+**App Search was discontinued in Elasticsearch 9.0 versions. See [blog](https://www.elastic.co/blog/app-search-to-elasticsearch)**
+
 <p align="center"><img src="https://github.com/elastic/app-search-javascript/blob/master/logo-app-search.png?raw=true" alt="Elastic App Search Logo"></p>
 
 <p align="center"><a href="https://circleci.com/gh/elastic/app-search-javascript"><img src="https://circleci.com/gh/elastic/app-search-javascript.svg?style=svg" alt="CircleCI buidl"></a></p>
